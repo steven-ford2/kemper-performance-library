@@ -5,3 +5,7 @@ Open this repository, read `AGENTS.md` and `README.md` completely, then run `pyt
 ## Latest user priority
 
 Favorites must occupy proposed banks **01–05**, not the last positions. Source artist banks are now **06–48**, retaining all 215 original Rig blueprints. Use `docs/favorites.md`, `specs/favorites.json`, and `data/favorites_source_map.json`. Pilot Favorites 01, and never overwrite real occupied banks without backed-up approval.
+
+## Purchased profile library update (2026-11-29)
+
+User owns the Tone Junkie Kemper Everything Pack, confirmed fulfilled order at $0; separately owns Sinewave Continuum OD. **Before GUI work**, read `docs/tone-junkie-2026-performance-plan.md` and `data/tone_junkie_2026_source_candidates.json`, inventory the user's actual downloaded ZIP and Rig Manager imported filenames, and reconcile 240 amp-pack candidates to specific rigs/cabs. Preserve the original source artist specs/effects and numerically first Favorites 01–05. Test a pilot with approved backups and bank occupancy check; do not claim that GitHub documentation changes installed these performances.
