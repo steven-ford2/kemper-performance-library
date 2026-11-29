@@ -37,6 +37,10 @@ The global wah expression assignment should not be changed blindly. A wah pedal 
 
 **The user wants the Favorites first, numerically.** `specs/favorites.json` defines full-copy Performances **01–05**, then the existing 43 artist Performances occupy **06–48**. `data/favorites_source_map.json` traces every copied Rig. Do not append the favorites after the artists, overwrite occupied real Kemper banks, or discard original source Rigs. The new order exists only in the repository until the hardware is inspected. Pilot FAVORITES 01 before loading the rest.
 
+## Tone Junkie Everything Pack acquisition — November 29, 2026
+
+User purchased and received the Tone Junkie Kemper Everything Pack ($0 after promotion). Read `docs/tone-junkie-2026-performance-plan.md` and `data/tone_junkie_2026_source_candidates.json` before selecting any source Rig. These are **catalog-based amp-pack candidates for all 240 original slots**, NOT verified individual Rig names or installed presets. Read the actual downloaded contents and match exact Rig tags, gain, cab, hardware compatibility and vendor inclusion terms before altering the specs or Rig Manager. Maintain owned Sinewave Continuum as the first choice for Mayer Continuum. SOLD 100 is the primary Journeyman source, with a potential EVM12L cab mismatch. Loanster/Trident for later Timmons sounds; original Electric Gypsy VHT is not verified in Tone Junkie. Do not import or commit proprietary files into this repository. No separate Mattfig/M. Britt purchase assumed.
+
 ## Artist priorities
 
 1. Mayer: include the separately requested five-song Continuum pilot in `specs/mayer-continuum-five-song-legacy.json`; import exact previous detailed spec from `archive`, preserve Sinewave Continuum character, especially AdrenaLinn-style "Don't Trust Myself" filter and "I Guess I Just Feel Like" fuzz outro experimental rig.
