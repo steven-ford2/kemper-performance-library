@@ -1,19 +1,23 @@
 {
-  "source_inventory_status": "not_inspected",
+  "source_inventory_status": "purchase_confirmed__downloaded_archive_not_inspected",
   "verified_owned_from_user_discussion": [
     "Sinewave Continuum OD Kemper pack",
     "Tone Junkie free JM Continuum rig",
-    "Kemper Remote"
+    "Kemper Remote",
+    "Tone Junkie Kemper Everything Pack (2026-11-29 confirmed fulfilled order; $0 after discount)"
   ],
   "device_note": "MK2; prior registration indicates PowerRack MK2, but inspect actual connected unit/model before assuming head/rack/power outputs.",
-  "capture_filenames": "not_known",
+  "capture_filenames": "not_known__exact_kipr_krig_names_need_local_zip_inventory",
   "audition_and_audio_calibration": "not_done",
   "hardware_network_connections": "not verified in current conversation",
   "candidate_libraries": [
     "Kemper factory/Rig Exchange",
     "owned Tone Junkie JM Continuum Rig",
     "owned Sinewave Continuum OD pack",
-    "other installed profiles determined by Rig Manager inventory"
+    "other installed profiles determined by Rig Manager inventory",
+    "Tone Junkie Kemper Everything Pack standard amp packs (contents not inspected)"
   ],
-  "prohibited": "Do not ship, redistribute, or commit commercial/profile files or exported settings copied from paid packs unless explicitly licensed."
+  "prohibited": "Do not ship, redistribute, or commit commercial/profile files or exported settings copied from paid packs unless explicitly licensed.",
+  "current_source_selection_overlay": "data/tone_junkie_2026_source_candidates.json",
+  "updated": "2026-11-29"
 }
