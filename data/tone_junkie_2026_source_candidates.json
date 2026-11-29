@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "date": "2026-11-29",
-  "purpose": "NONDESTRUCTIVE Ton e Junkie Everything Pack + Sinewave source suggestions for all existing Kemper 48x5 blueprints",
+  "purpose": "Non-destructive Tone Junkie Everything Pack + Sinewave source suggestions for all existing Kemper 48×5 blueprints",
   "status": "candidate_map_only__not_loaded_or_auditioned",
   "notice": "Tone Junkie Everything Pack purchase/fulfilled confirmed from user screenshot; actual downloaded ZIP contents and filename list not available. Catalog listing does NOT establish the exact contents of this customer's archive. Never treat candidate pack names as imported exact Rig files.",
   "existing_spec_preservation": "All legacy specs/favorites.json and artist specs untouched; existing gain/effects/remote mappings remain authoritative until reviewed.",
