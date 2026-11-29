@@ -1,0 +1,4181 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-29",
+  "purpose": "NONDESTRUCTIVE Ton e Junkie Everything Pack + Sinewave source suggestions for all existing Kemper 48x5 blueprints",
+  "status": "candidate_map_only__not_loaded_or_auditioned",
+  "notice": "Tone Junkie Everything Pack purchase/fulfilled confirmed from user screenshot; actual downloaded ZIP contents and filename list not available. Catalog listing does NOT establish the exact contents of this customer's archive. Never treat candidate pack names as imported exact Rig files.",
+  "existing_spec_preservation": "All legacy specs/favorites.json and artist specs untouched; existing gain/effects/remote mappings remain authoritative until reviewed.",
+  "vendor_catalog_url": "https://tonejunkiestore.com/profile-packs",
+  "vendor_inclusion_policy": "Everything Pack covers standard Kemper packs available at purchase, excludes artist, official-brand, and Inspired By releases, and is not a future-update subscription.",
+  "packs": {
+    "SIN": {
+      "name": "Sinewave Continuum OD",
+      "source": "owned_separately",
+      "description": "Exact commercial source pack previously purchased; user archive/rig tags not inspected",
+      "physical_pack_confirmed": null
+    },
+    "TRK": {
+      "name": "Too Stone Krystal",
+      "source": "tone_junkie_standard",
+      "description": "Two-Rock-style stand-in; not an exact Mayer signature amplifier",
+      "physical_pack_confirmed": false
+    },
+    "MBL": {
+      "name": "65 JM BluesMaker",
+      "source": "tone_junkie_standard",
+      "description": "Mayer-oriented Fender-style alternative; compare to Sinewave",
+      "physical_pack_confirmed": false
+    },
+    "FEN": {
+      "name": "65 Twin Verb",
+      "source": "tone_junkie_standard",
+      "description": "Fender Twin-style clean",
+      "physical_pack_confirmed": false
+    },
+    "DRV": {
+      "name": "67 DLX DRV",
+      "source": "tone_junkie_standard",
+      "description": "Fender Deluxe-style clean/edge",
+      "physical_pack_confirmed": false
+    },
+    "VIB": {
+      "name": "64 Vibeverb Kemper 2.0",
+      "source": "tone_junkie_standard",
+      "description": "Vibroverb-family; audition both clean and edge captures",
+      "physical_pack_confirmed": false
+    },
+    "STR": {
+      "name": "String Singer",
+      "source": "tone_junkie_standard",
+      "description": "Dumble Steel String Singer-style clean; not an ODS",
+      "physical_pack_confirmed": false
+    },
+    "ODS": {
+      "name": "DMBL ODS 124",
+      "source": "tone_junkie_standard",
+      "description": "Dumble ODS-style clean/overdrive, sometimes lower-mid-forward",
+      "physical_pack_confirmed": false
+    },
+    "O183": {
+      "name": "ODS 183",
+      "source": "tone_junkie_standard",
+      "description": "Different Dumble ODS circuit/voice; do not assume same response",
+      "physical_pack_confirmed": false
+    },
+    "HRM": {
+      "name": "DMBL HRM",
+      "source": "tone_junkie_standard",
+      "description": "Post-overdrive tone-stack D-style; compare to non-HRM",
+      "physical_pack_confirmed": false
+    },
+    "PLEX": {
+      "name": "Purple Plexi Kemper 2.0",
+      "source": "tone_junkie_standard",
+      "description": "Vintage Marshall-style; candidate for Hendrix and early EVH",
+      "physical_pack_confirmed": false
+    },
+    "JMP": {
+      "name": "1968 Mars JMP Super PA 100 Kemper 2.0",
+      "source": "tone_junkie_standard",
+      "description": "Vintage Marshall-family alternative; amp topology differs from original rigs",
+      "physical_pack_confirmed": false
+    },
+    "JOS": {
+      "name": "JOSE 100",
+      "source": "tone_junkie_standard",
+      "description": "Hot-rodded Marshall; 1980s lead approximation",
+      "physical_pack_confirmed": false
+    },
+    "SLO": {
+      "name": "SOLD 100",
+      "source": "tone_junkie_standard",
+      "description": "Soldano SLO-100 capture; 4x12 Greenback/G12H30 cabs differ from Clapton's EVM12L touring cabs",
+      "physical_pack_confirmed": false
+    },
+    "BE": {
+      "name": "BE50LX",
+      "source": "tone_junkie_standard",
+      "description": "Friedman BE-style boosted Marshall; not a historically exact Carvin/Laney/Cornford",
+      "physical_pack_confirmed": false
+    },
+    "JCM": {
+      "name": "Mars 2204",
+      "source": "tone_junkie_standard",
+      "description": "JCM800 2204 family",
+      "physical_pack_confirmed": false
+    },
+    "LAN": {
+      "name": "Mars LJ 800",
+      "source": "tone_junkie_standard",
+      "description": "Marshall-family fast articulate alternative where exact Laney is unavailable",
+      "physical_pack_confirmed": false
+    },
+    "DEL": {
+      "name": "57 5e3 Deluxe",
+      "source": "tone_junkie_standard",
+      "description": "Tweed Deluxe; not a Fender Champ",
+      "physical_pack_confirmed": false
+    },
+    "CHP": {
+      "name": "65 Champ Kemper 2.0",
+      "source": "tone_junkie_standard",
+      "description": "1965 Champ family; not an exact early-1970s tweed Champ",
+      "physical_pack_confirmed": false
+    },
+    "TW8": {
+      "name": "18 Watt Custom",
+      "source": "tone_junkie_standard",
+      "description": "Marshall 18W family: NOT an exact JTM45/Bluesbreaker",
+      "physical_pack_confirmed": false
+    },
+    "AC": {
+      "name": "66 AC30 Kemper 2.0",
+      "source": "tone_junkie_standard",
+      "description": "Vox AC30 family",
+      "physical_pack_confirmed": false
+    },
+    "HI": {
+      "name": "Hi What 504",
+      "source": "tone_junkie_standard",
+      "description": "Hiwatt DR504 family",
+      "physical_pack_confirmed": false
+    },
+    "LON": {
+      "name": "Loanster",
+      "source": "tone_junkie_standard",
+      "description": "Mesa Lone Star family; relevant to later Timmons rigs",
+      "physical_pack_confirmed": false
+    },
+    "TRI": {
+      "name": "Trident",
+      "source": "tone_junkie_standard",
+      "description": "Mesa Stiletto Trident family; relevant to Timmons Stiletto tones",
+      "physical_pack_confirmed": false
+    },
+    "MRK": {
+      "name": "MRK7",
+      "source": "tone_junkie_standard",
+      "description": "Mesa Mark-series modern approximation, not Mark IIC+ or 5150",
+      "physical_pack_confirmed": false
+    },
+    "STE": {
+      "name": "Stealth 50",
+      "source": "tone_junkie_standard",
+      "description": "Higher-gain candidate; exact amp provenance and included captures must be checked locally",
+      "physical_pack_confirmed": false
+    },
+    "JUB": {
+      "name": "Silver Jubilee Kemper 2.0",
+      "source": "tone_junkie_standard",
+      "description": "Marshall Jubilee family; alternative for singing British lead",
+      "physical_pack_confirmed": false
+    },
+    "ACOUSTIC": {
+      "name": "NO_AMP_PROFILE__INSTRUMENT_REQUIRED",
+      "source": "not_a_pack",
+      "description": "True acoustic, 12-string, or nylon instrument required; electric amp model cannot reproduce source instrument",
+      "physical_pack_confirmed": false
+    }
+  },
+  "slots": [
+    {
+      "performance_number": 1,
+      "performance_name": "FAV MAYER CLAPTON",
+      "slot": 1,
+      "slot_name": "M TRUST",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": {
+        "performance_number": 8,
+        "slot": 1,
+        "source_rig_name": "DONT TRUST SELF"
+      },
+      "curation_note": "Preserve Sinewave AdrenaLinn-like rhythmic filter; do not replace with ordinary auto-wah. NG-2/3 fuzz is separate.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 1,
+      "performance_name": "FAV MAYER CLAPTON",
+      "slot": 2,
+      "slot_name": "M GRAVITY",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": {
+        "performance_number": 8,
+        "slot": 2,
+        "source_rig_name": "GRAVITY"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 1,
+      "performance_name": "FAV MAYER CLAPTON",
+      "slot": 3,
+      "slot_name": "M SLOW DANCE",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": {
+        "performance_number": 8,
+        "slot": 3,
+        "source_rig_name": "SLOW DANCING"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 1,
+      "performance_name": "FAV MAYER CLAPTON",
+      "slot": 4,
+      "slot_name": "C BEANO",
+      "candidate_primary": "TW8",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": {
+        "performance_number": 26,
+        "slot": 1,
+        "source_rig_name": "BEANO"
+      },
+      "curation_note": "No verified JTM45/Bluesbreaker exact match in catalog: 18 Watt Custom is only a fallback, and its circuit is materially different.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 1,
+      "performance_name": "FAV MAYER CLAPTON",
+      "slot": 5,
+      "slot_name": "C LAYLA",
+      "candidate_primary": "CHP",
+      "candidate_alternates": [
+        "DEL"
+      ],
+      "favorite_source": {
+        "performance_number": 26,
+        "slot": 3,
+        "source_rig_name": "LAYLA CHAMP"
+      },
+      "curation_note": "Layla-era studio Champ fidelity depends on small-speaker cabinet character. 65 Champ is not identical to a tweed-era Champ.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 2,
+      "performance_name": "FAV HENDRIX SRV",
+      "slot": 1,
+      "slot_name": "H PURPLE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": {
+        "performance_number": 14,
+        "slot": 2,
+        "source_rig_name": "PURPLE HAZE"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 2,
+      "performance_name": "FAV HENDRIX SRV",
+      "slot": 2,
+      "slot_name": "H LITTLE WING",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": {
+        "performance_number": 14,
+        "slot": 4,
+        "source_rig_name": "LITTLE WING"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 2,
+      "performance_name": "FAV HENDRIX SRV",
+      "slot": 3,
+      "slot_name": "H MACHINE GUN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": {
+        "performance_number": 16,
+        "slot": 1,
+        "source_rig_name": "MACHINE GUN"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 2,
+      "performance_name": "FAV HENDRIX SRV",
+      "slot": 4,
+      "slot_name": "SRV PRIDE JOY",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": {
+        "performance_number": 19,
+        "slot": 2,
+        "source_rig_name": "PRIDE JOY"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 2,
+      "performance_name": "FAV HENDRIX SRV",
+      "slot": 5,
+      "slot_name": "SRV TEXAS",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": {
+        "performance_number": 19,
+        "slot": 3,
+        "source_rig_name": "TEXAS FLOOD"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 3,
+      "performance_name": "FAV BECK BLUES",
+      "slot": 1,
+      "slot_name": "BECK LOVERS",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": {
+        "performance_number": 44,
+        "slot": 1,
+        "source_rig_name": "CAUSE LOVERS"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 3,
+      "performance_name": "FAV BECK BLUES",
+      "slot": 2,
+      "slot_name": "BECK FREEWAY",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": {
+        "performance_number": 44,
+        "slot": 2,
+        "source_rig_name": "FREEWAY JAM"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 3,
+      "performance_name": "FAV BECK BLUES",
+      "slot": 3,
+      "slot_name": "BECK LED BOOTS",
+      "candidate_primary": "JCM",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": {
+        "performance_number": 44,
+        "slot": 3,
+        "source_rig_name": "LED BOOTS"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 3,
+      "performance_name": "FAV BECK BLUES",
+      "slot": 4,
+      "slot_name": "C PRETENDING",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": {
+        "performance_number": 30,
+        "slot": 1,
+        "source_rig_name": "PRETENDING"
+      },
+      "curation_note": "Journeyman: compare SLO studio cabs with EVM12L cabinet swap where an authorized compatible cab exists; do not assume an EVM cab is in Tone Junkie.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 3,
+      "performance_name": "FAV BECK BLUES",
+      "slot": 5,
+      "slot_name": "SRV LENNY",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": {
+        "performance_number": 19,
+        "slot": 5,
+        "source_rig_name": "LENNY"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 4,
+      "performance_name": "FAV SHRED VH",
+      "slot": 1,
+      "slot_name": "VAI LOVE GOD",
+      "candidate_primary": "BE",
+      "candidate_alternates": [
+        "SLO"
+      ],
+      "favorite_source": {
+        "performance_number": 38,
+        "slot": 1,
+        "source_rig_name": "VAI FTLOG"
+      },
+      "curation_note": "Carvin X100B not verified in Tone Junkie catalog; BE50LX/SOLD100 are practical tonal stand-ins only.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 4,
+      "performance_name": "FAV SHRED VH",
+      "slot": 2,
+      "slot_name": "GILBERT GOY",
+      "candidate_primary": "LAN",
+      "candidate_alternates": [
+        "BE"
+      ],
+      "favorite_source": {
+        "performance_number": 38,
+        "slot": 3,
+        "source_rig_name": "GILBERT GOY"
+      },
+      "curation_note": "Laney original for Gilbert is not a Marshall; do not label Mars LJ800 as an exact source.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 4,
+      "performance_name": "FAV SHRED VH",
+      "slot": 3,
+      "slot_name": "BECKER ALT",
+      "candidate_primary": "JCM",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": {
+        "performance_number": 38,
+        "slot": 5,
+        "source_rig_name": "BECKER ALTIT"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 4,
+      "performance_name": "FAV SHRED VH",
+      "slot": 4,
+      "slot_name": "VH1 BROWN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": {
+        "performance_number": 39,
+        "slot": 1,
+        "source_rig_name": "VH1 BROWN"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 4,
+      "performance_name": "FAV SHRED VH",
+      "slot": 5,
+      "slot_name": "VH FAIR",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JOS"
+      ],
+      "favorite_source": {
+        "performance_number": 39,
+        "slot": 3,
+        "source_rig_name": "VH FAIR"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 5,
+      "performance_name": "FAV EAGLES FM",
+      "slot": 1,
+      "slot_name": "NIGHTS FELDER",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": {
+        "performance_number": 48,
+        "slot": 2,
+        "source_rig_name": "NIGHTS FELDER"
+      },
+      "curation_note": "One of These Nights Felder reference: 1959 Les Paul into narrow-panel tweed Deluxe; select a restrained pushed Deluxe capture.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 5,
+      "performance_name": "FAV EAGLES FM",
+      "slot": 2,
+      "slot_name": "WITCHY RIFF",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DEL"
+      ],
+      "favorite_source": {
+        "performance_number": 48,
+        "slot": 4,
+        "source_rig_name": "WITCHY RIFF"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 5,
+      "performance_name": "FAV EAGLES FM",
+      "slot": 3,
+      "slot_name": "FM DREAMS",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": {
+        "performance_number": 46,
+        "slot": 1,
+        "source_rig_name": "DREAMS CLEAN"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 5,
+      "performance_name": "FAV EAGLES FM",
+      "slot": 4,
+      "slot_name": "FM GO YOUR WAY",
+      "candidate_primary": "HI",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": {
+        "performance_number": 46,
+        "slot": 2,
+        "source_rig_name": "GO YOUR WAY"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 5,
+      "performance_name": "FAV EAGLES FM",
+      "slot": 5,
+      "slot_name": "FM CHAIN",
+      "candidate_primary": "HI",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": {
+        "performance_number": 46,
+        "slot": 3,
+        "source_rig_name": "THE CHAIN OUTRO"
+      },
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 6,
+      "performance_name": "MAYER CORE",
+      "slot": 1,
+      "slot_name": "TRIO - DRIVE",
+      "candidate_primary": "TRK",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 6,
+      "performance_name": "MAYER CORE",
+      "slot": 2,
+      "slot_name": "CONTINUUM - SIG",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 6,
+      "performance_name": "MAYER CORE",
+      "slot": 3,
+      "slot_name": "AMERICANA - CLEAN",
+      "candidate_primary": "DRV",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 6,
+      "performance_name": "MAYER CORE",
+      "slot": 4,
+      "slot_name": "SEARCH - MODERN",
+      "candidate_primary": "MBL",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": "JMOD is a tonal target, not a verified Tone Junkie JMOD capture.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 6,
+      "performance_name": "MAYER CORE",
+      "slot": 5,
+      "slot_name": "SOB ROCK - 80S",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "SLO"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 7,
+      "performance_name": "TRIO NOKIA",
+      "slot": 1,
+      "slot_name": "WHO DID I WAS",
+      "candidate_primary": "TRK",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 7,
+      "performance_name": "TRIO NOKIA",
+      "slot": 2,
+      "slot_name": "GOOD LOVE",
+      "candidate_primary": "TRK",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 7,
+      "performance_name": "TRIO NOKIA",
+      "slot": 3,
+      "slot_name": "WAIT TOMORROW",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 7,
+      "performance_name": "TRIO NOKIA",
+      "slot": 4,
+      "slot_name": "VULTURES NOKIA",
+      "candidate_primary": "TRK",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 7,
+      "performance_name": "TRIO NOKIA",
+      "slot": 5,
+      "slot_name": "OUT OF MY MIND",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 8,
+      "performance_name": "CONTINUUM",
+      "slot": 1,
+      "slot_name": "DONT TRUST SELF",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 8,
+      "performance_name": "CONTINUUM",
+      "slot": 2,
+      "slot_name": "GRAVITY",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 8,
+      "performance_name": "CONTINUUM",
+      "slot": 3,
+      "slot_name": "SLOW DANCING",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 8,
+      "performance_name": "CONTINUUM",
+      "slot": 4,
+      "slot_name": "BELIEF",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 8,
+      "performance_name": "CONTINUUM",
+      "slot": 5,
+      "slot_name": "IN REPAIR / LEAD",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 9,
+      "performance_name": "AMERICANA",
+      "slot": 1,
+      "slot_name": "QUEEN / OLIVIA",
+      "candidate_primary": "DRV",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 9,
+      "performance_name": "AMERICANA",
+      "slot": 2,
+      "slot_name": "BORN / LIVING",
+      "candidate_primary": "DRV",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 9,
+      "performance_name": "AMERICANA",
+      "slot": 3,
+      "slot_name": "PARADISE FUNK",
+      "candidate_primary": "DRV",
+      "candidate_alternates": [
+        "LON"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 9,
+      "performance_name": "AMERICANA",
+      "slot": 4,
+      "slot_name": "DEAR / WAITING",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 9,
+      "performance_name": "AMERICANA",
+      "slot": 5,
+      "slot_name": "ACOUSTIC / FOLK",
+      "candidate_primary": "AC",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 10,
+      "performance_name": "SEARCH",
+      "slot": 1,
+      "slot_name": "STILL FEEL MAN",
+      "candidate_primary": "MBL",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 10,
+      "performance_name": "SEARCH",
+      "slot": 2,
+      "slot_name": "MOVING ON",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "MBL"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 10,
+      "performance_name": "SEARCH",
+      "slot": 3,
+      "slot_name": "HELPLESS",
+      "candidate_primary": "MBL",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 10,
+      "performance_name": "SEARCH",
+      "slot": 4,
+      "slot_name": "ROSIE",
+      "candidate_primary": "MBL",
+      "candidate_alternates": [
+        "SIN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 10,
+      "performance_name": "SEARCH",
+      "slot": 5,
+      "slot_name": "CHANGING / WAVE",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "MBL"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 11,
+      "performance_name": "SOB ROCK",
+      "slot": 1,
+      "slot_name": "LAST TRAIN HOME",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 11,
+      "performance_name": "SOB ROCK",
+      "slot": 2,
+      "slot_name": "WILD BLUE",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 11,
+      "performance_name": "SOB ROCK",
+      "slot": 3,
+      "slot_name": "NEW LIGHT",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "MBL"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 11,
+      "performance_name": "SOB ROCK",
+      "slot": 4,
+      "slot_name": "FEEL LIKE OUTRO",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": "I Guess I Just Feel Like outro: fuzz effect is essential; do not confuse an amp profile with the fuzz circuit.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 11,
+      "performance_name": "SOB ROCK",
+      "slot": 5,
+      "slot_name": "SHOT IN DARK",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 12,
+      "performance_name": "BATTLE EXTRAS",
+      "slot": 1,
+      "slot_name": "EDGE OF DESIRE",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 12,
+      "performance_name": "BATTLE EXTRAS",
+      "slot": 2,
+      "slot_name": "HEARTBREAK WAR",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "TRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 12,
+      "performance_name": "BATTLE EXTRAS",
+      "slot": 3,
+      "slot_name": "CROSSROADS NG2",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": "Crossroads NG-2/NG-3 style fuzz: likely needs a separate fuzz simulation; Tone Junkie amp pack does not imply that pedal.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 12,
+      "performance_name": "BATTLE EXTRAS",
+      "slot": 4,
+      "slot_name": "ASSASSIN",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "SLO"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 12,
+      "performance_name": "BATTLE EXTRAS",
+      "slot": 5,
+      "slot_name": "MAYER SOUL LEAD",
+      "candidate_primary": "SIN",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 13,
+      "performance_name": "HENDRIX CORE",
+      "slot": 1,
+      "slot_name": "EXPERIENCED",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 13,
+      "performance_name": "HENDRIX CORE",
+      "slot": 2,
+      "slot_name": "AXIS",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 13,
+      "performance_name": "HENDRIX CORE",
+      "slot": 3,
+      "slot_name": "LADYLAND",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 13,
+      "performance_name": "HENDRIX CORE",
+      "slot": 4,
+      "slot_name": "GYPSYS",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 13,
+      "performance_name": "HENDRIX CORE",
+      "slot": 5,
+      "slot_name": "CRY LOVE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 14,
+      "performance_name": "HENDRIX 1967",
+      "slot": 1,
+      "slot_name": "HEY JOE/WIND",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 14,
+      "performance_name": "HENDRIX 1967",
+      "slot": 2,
+      "slot_name": "PURPLE HAZE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 14,
+      "performance_name": "HENDRIX 1967",
+      "slot": 3,
+      "slot_name": "FOXEY/MANIC",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 14,
+      "performance_name": "HENDRIX 1967",
+      "slot": 4,
+      "slot_name": "LITTLE WING",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 14,
+      "performance_name": "HENDRIX 1967",
+      "slot": 5,
+      "slot_name": "BOLD/SPANISH",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 15,
+      "performance_name": "HENDRIX LADYLAND",
+      "slot": 1,
+      "slot_name": "VOODOO RETURN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 15,
+      "performance_name": "HENDRIX LADYLAND",
+      "slot": 2,
+      "slot_name": "WATCHTOWER",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 15,
+      "performance_name": "HENDRIX LADYLAND",
+      "slot": 3,
+      "slot_name": "VOODOO CHILE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 15,
+      "performance_name": "HENDRIX LADYLAND",
+      "slot": 4,
+      "slot_name": "CROSSTOWN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 15,
+      "performance_name": "HENDRIX LADYLAND",
+      "slot": 5,
+      "slot_name": "GYPSY/1983",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 16,
+      "performance_name": "HENDRIX GYPSYS",
+      "slot": 1,
+      "slot_name": "MACHINE GUN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 16,
+      "performance_name": "HENDRIX GYPSYS",
+      "slot": 2,
+      "slot_name": "WHO KNOWS",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 16,
+      "performance_name": "HENDRIX GYPSYS",
+      "slot": 3,
+      "slot_name": "POWER SOUL",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 16,
+      "performance_name": "HENDRIX GYPSYS",
+      "slot": 4,
+      "slot_name": "MESSAGE LOVE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 16,
+      "performance_name": "HENDRIX GYPSYS",
+      "slot": 5,
+      "slot_name": "BOG FUNK",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 17,
+      "performance_name": "HENDRIX CRY LOVE",
+      "slot": 1,
+      "slot_name": "FREEDOM/EZY",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 17,
+      "performance_name": "HENDRIX CRY LOVE",
+      "slot": 2,
+      "slot_name": "NIGHT/STORM",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 17,
+      "performance_name": "HENDRIX CRY LOVE",
+      "slot": 3,
+      "slot_name": "ANGEL/DRIFT",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 17,
+      "performance_name": "HENDRIX CRY LOVE",
+      "slot": 4,
+      "slot_name": "STRAIGHT/BELLY",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 17,
+      "performance_name": "HENDRIX CRY LOVE",
+      "slot": 5,
+      "slot_name": "ASTRO/FRIEND",
+      "candidate_primary": "JMP",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 18,
+      "performance_name": "SRV CORE",
+      "slot": 1,
+      "slot_name": "PRIDE JOY",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 18,
+      "performance_name": "SRV CORE",
+      "slot": 2,
+      "slot_name": "TEXAS LEAD",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 18,
+      "performance_name": "SRV CORE",
+      "slot": 3,
+      "slot_name": "COLD SHOT",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 18,
+      "performance_name": "SRV CORE",
+      "slot": 4,
+      "slot_name": "SCUTTLE",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 18,
+      "performance_name": "SRV CORE",
+      "slot": 5,
+      "slot_name": "SAY WHAT",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 19,
+      "performance_name": "SRV TEXAS FLOOD",
+      "slot": 1,
+      "slot_name": "LOVE STRUCK",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 19,
+      "performance_name": "SRV TEXAS FLOOD",
+      "slot": 2,
+      "slot_name": "PRIDE JOY",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 19,
+      "performance_name": "SRV TEXAS FLOOD",
+      "slot": 3,
+      "slot_name": "TEXAS FLOOD",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 19,
+      "performance_name": "SRV TEXAS FLOOD",
+      "slot": 4,
+      "slot_name": "TELL ME",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 19,
+      "performance_name": "SRV TEXAS FLOOD",
+      "slot": 5,
+      "slot_name": "LENNY",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 20,
+      "performance_name": "SRV WEATHER",
+      "slot": 1,
+      "slot_name": "SCUTTLE",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 20,
+      "performance_name": "SRV WEATHER",
+      "slot": 2,
+      "slot_name": "COULDNT STAND",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 20,
+      "performance_name": "SRV WEATHER",
+      "slot": 3,
+      "slot_name": "TIN PAN",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 20,
+      "performance_name": "SRV WEATHER",
+      "slot": 4,
+      "slot_name": "VOODOO CHILE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 20,
+      "performance_name": "SRV WEATHER",
+      "slot": 5,
+      "slot_name": "COLD SHOT",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 21,
+      "performance_name": "SRV SOUL",
+      "slot": 1,
+      "slot_name": "SAY WHAT",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 21,
+      "performance_name": "SRV SOUL",
+      "slot": 2,
+      "slot_name": "CHANGE IT",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 21,
+      "performance_name": "SRV SOUL",
+      "slot": 3,
+      "slot_name": "LIFE WITHOUT",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 21,
+      "performance_name": "SRV SOUL",
+      "slot": 4,
+      "slot_name": "LOOK AT LITTLE",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 21,
+      "performance_name": "SRV SOUL",
+      "slot": 5,
+      "slot_name": "GONE HOME",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 22,
+      "performance_name": "SRV IN STEP",
+      "slot": 1,
+      "slot_name": "CROSS FIRE",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 22,
+      "performance_name": "SRV IN STEP",
+      "slot": 2,
+      "slot_name": "TIGHTROPE",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 22,
+      "performance_name": "SRV IN STEP",
+      "slot": 3,
+      "slot_name": "LEAVE MY GIRL",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 22,
+      "performance_name": "SRV IN STEP",
+      "slot": 4,
+      "slot_name": "WALL OF DENIAL",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 22,
+      "performance_name": "SRV IN STEP",
+      "slot": 5,
+      "slot_name": "RIVIERA",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 23,
+      "performance_name": "SRV LIVE",
+      "slot": 1,
+      "slot_name": "MONTREUX 82",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 23,
+      "performance_name": "SRV LIVE",
+      "slot": 2,
+      "slot_name": "MONTREUX 85",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 23,
+      "performance_name": "SRV LIVE",
+      "slot": 3,
+      "slot_name": "EL MOCAMBO",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 23,
+      "performance_name": "SRV LIVE",
+      "slot": 4,
+      "slot_name": "LIVE ALIVE",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 23,
+      "performance_name": "SRV LIVE",
+      "slot": 5,
+      "slot_name": "AUSTIN CITY",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 24,
+      "performance_name": "SRV FAMILY STYLE",
+      "slot": 1,
+      "slot_name": "HARD TO BE",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 24,
+      "performance_name": "SRV FAMILY STYLE",
+      "slot": 2,
+      "slot_name": "TELEPHONE SONG",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 24,
+      "performance_name": "SRV FAMILY STYLE",
+      "slot": 3,
+      "slot_name": "TICK TOCK",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 24,
+      "performance_name": "SRV FAMILY STYLE",
+      "slot": 4,
+      "slot_name": "WHITE BOOTS",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 24,
+      "performance_name": "SRV FAMILY STYLE",
+      "slot": 5,
+      "slot_name": "BROTHERS",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 25,
+      "performance_name": "SRV SKY CRYING",
+      "slot": 1,
+      "slot_name": "SKY IS CRYING",
+      "candidate_primary": "STR",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 25,
+      "performance_name": "SRV SKY CRYING",
+      "slot": 2,
+      "slot_name": "LITTLE WING",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "STR"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 25,
+      "performance_name": "SRV SKY CRYING",
+      "slot": 3,
+      "slot_name": "CHITLINS",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 25,
+      "performance_name": "SRV SKY CRYING",
+      "slot": 4,
+      "slot_name": "WHAM",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 25,
+      "performance_name": "SRV SKY CRYING",
+      "slot": 5,
+      "slot_name": "LIFE BY DROP",
+      "candidate_primary": "ACOUSTIC",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Instrument requirement cannot be solved by profile choice."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 26,
+      "performance_name": "CLAPTON CORE",
+      "slot": 1,
+      "slot_name": "BEANO",
+      "candidate_primary": "TW8",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": "No verified JTM45/Bluesbreaker exact match in catalog: 18 Watt Custom is only a fallback, and its circuit is materially different.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 26,
+      "performance_name": "CLAPTON CORE",
+      "slot": 2,
+      "slot_name": "CREAM WOMAN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 26,
+      "performance_name": "CLAPTON CORE",
+      "slot": 3,
+      "slot_name": "LAYLA CHAMP",
+      "candidate_primary": "CHP",
+      "candidate_alternates": [
+        "DEL"
+      ],
+      "favorite_source": null,
+      "curation_note": "Layla-era studio Champ fidelity depends on small-speaker cabinet character. 65 Champ is not identical to a tweed-era Champ.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 26,
+      "performance_name": "CLAPTON CORE",
+      "slot": 4,
+      "slot_name": "BLACKIE",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 26,
+      "performance_name": "CLAPTON CORE",
+      "slot": 5,
+      "slot_name": "JOURNEY",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": "Journeyman touring foundation is SLO-100 + active Strat midboost + EVM12L 4x12 + stereo rack processing.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 27,
+      "performance_name": "CLAPTON MARSHALL",
+      "slot": 1,
+      "slot_name": "BEANO BLUES",
+      "candidate_primary": "TW8",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 27,
+      "performance_name": "CLAPTON MARSHALL",
+      "slot": 2,
+      "slot_name": "BEANO CLEAN",
+      "candidate_primary": "TW8",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 27,
+      "performance_name": "CLAPTON MARSHALL",
+      "slot": 3,
+      "slot_name": "CREAM FRESH",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 27,
+      "performance_name": "CLAPTON MARSHALL",
+      "slot": 4,
+      "slot_name": "WOMAN TONE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 27,
+      "performance_name": "CLAPTON MARSHALL",
+      "slot": 5,
+      "slot_name": "CROSSROADS",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 28,
+      "performance_name": "CLAPTON DOMINOS",
+      "slot": 1,
+      "slot_name": "LAYLA RIFF",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "CHP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 28,
+      "performance_name": "CLAPTON DOMINOS",
+      "slot": 2,
+      "slot_name": "LAYLA SLIDE",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "CHP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 28,
+      "performance_name": "CLAPTON DOMINOS",
+      "slot": 3,
+      "slot_name": "BELL BOTTOM",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "CHP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 28,
+      "performance_name": "CLAPTON DOMINOS",
+      "slot": 4,
+      "slot_name": "KEY TO HIGHWAY",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 28,
+      "performance_name": "CLAPTON DOMINOS",
+      "slot": 5,
+      "slot_name": "ANYDAY",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "CHP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 29,
+      "performance_name": "CLAPTON BLACKIE",
+      "slot": 1,
+      "slot_name": "LAY DOWN",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 29,
+      "performance_name": "CLAPTON BLACKIE",
+      "slot": 2,
+      "slot_name": "COCAINE",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 29,
+      "performance_name": "CLAPTON BLACKIE",
+      "slot": 3,
+      "slot_name": "WONDERFUL",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 29,
+      "performance_name": "CLAPTON BLACKIE",
+      "slot": 4,
+      "slot_name": "SHERIFF",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 29,
+      "performance_name": "CLAPTON BLACKIE",
+      "slot": 5,
+      "slot_name": "80S BOOST",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "SLO"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 30,
+      "performance_name": "CLAPTON JOURNEY",
+      "slot": 1,
+      "slot_name": "PRETENDING",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": "Pretending: SLO medium-gain; stereo chorus, tempo-appropriate short/moderate delay; avoid excessive preamp gain.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 30,
+      "performance_name": "CLAPTON JOURNEY",
+      "slot": 2,
+      "slot_name": "BAD LOVE",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": "Bad Love: SLO medium gain; mid-boosted Strat lead, restrained stereo modulation.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 30,
+      "performance_name": "CLAPTON JOURNEY",
+      "slot": 3,
+      "slot_name": "OLD LOVE",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": "Old Love: SLO smoother lead, dynamic neck pickup; preserve long vocal sustain.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 30,
+      "performance_name": "CLAPTON JOURNEY",
+      "slot": 4,
+      "slot_name": "RUNNING FAITH",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": "Running on Faith: cleaner/milder SLO or another period-appropriate clean path; refrain from heavy lead gain.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 30,
+      "performance_name": "CLAPTON JOURNEY",
+      "slot": 5,
+      "slot_name": "NO ALIBIS",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": "No Alibis: maintain 1989 live-era stereo chorus and midrange without aggressive modern saturation.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 31,
+      "performance_name": "CLAPTON BLUES PLUS",
+      "slot": 1,
+      "slot_name": "FROM CRADLE",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 31,
+      "performance_name": "CLAPTON BLUES PLUS",
+      "slot": 2,
+      "slot_name": "UNPLUGGED",
+      "candidate_primary": "ACOUSTIC",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Instrument requirement cannot be solved by profile choice."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 31,
+      "performance_name": "CLAPTON BLUES PLUS",
+      "slot": 3,
+      "slot_name": "RIDING KING",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "DEL"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 31,
+      "performance_name": "CLAPTON BLUES PLUS",
+      "slot": 4,
+      "slot_name": "CLAPTON STRAT",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 31,
+      "performance_name": "CLAPTON BLUES PLUS",
+      "slot": 5,
+      "slot_name": "RECENT BLUES",
+      "candidate_primary": "VIB",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 32,
+      "performance_name": "RF CORE",
+      "slot": 1,
+      "slot_name": "ODS CLEAN",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 32,
+      "performance_name": "RF CORE",
+      "slot": 2,
+      "slot_name": "ODS PAB",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 32,
+      "performance_name": "RF CORE",
+      "slot": 3,
+      "slot_name": "ODS LEAD",
+      "candidate_primary": "O183",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 32,
+      "performance_name": "RF CORE",
+      "slot": 4,
+      "slot_name": "ZENDRIVE CLEAN",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "HRM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 32,
+      "performance_name": "RF CORE",
+      "slot": 5,
+      "slot_name": "LITTLE WALTER",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 33,
+      "performance_name": "RF EARLY 80S",
+      "slot": 1,
+      "slot_name": "YELLOWJACKETS",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 33,
+      "performance_name": "RF EARLY 80S",
+      "slot": 2,
+      "slot_name": "WILD ABOUT",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "HRM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 33,
+      "performance_name": "RF EARLY 80S",
+      "slot": 3,
+      "slot_name": "TALK DAUGHTER",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 33,
+      "performance_name": "RF EARLY 80S",
+      "slot": 4,
+      "slot_name": "BLUE LINE PRE",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 33,
+      "performance_name": "RF EARLY 80S",
+      "slot": 5,
+      "slot_name": "EARLY LEAD",
+      "candidate_primary": "O183",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 34,
+      "performance_name": "RF BLUE LINE",
+      "slot": 1,
+      "slot_name": "B LINE CLEAN",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "HRM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 34,
+      "performance_name": "RF BLUE LINE",
+      "slot": 2,
+      "slot_name": "B LINE DRIVE",
+      "candidate_primary": "O183",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 34,
+      "performance_name": "RF BLUE LINE",
+      "slot": 3,
+      "slot_name": "CANNONBALL",
+      "candidate_primary": "O183",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 34,
+      "performance_name": "RF BLUE LINE",
+      "slot": 4,
+      "slot_name": "HELP THE POOR",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 34,
+      "performance_name": "RF BLUE LINE",
+      "slot": 5,
+      "slot_name": "BLUE LINE LEAD",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "HRM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 35,
+      "performance_name": "RF 1997-2009",
+      "slot": 1,
+      "slot_name": "SOUL ON TEN",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 35,
+      "performance_name": "RF 1997-2009",
+      "slot": 2,
+      "slot_name": "HAND FATE",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 35,
+      "performance_name": "RF 1997-2009",
+      "slot": 3,
+      "slot_name": "SUPERNATURAL",
+      "candidate_primary": "HRM",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 35,
+      "performance_name": "RF 1997-2009",
+      "slot": 4,
+      "slot_name": "TRUTH",
+      "candidate_primary": "O183",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 35,
+      "performance_name": "RF 1997-2009",
+      "slot": 5,
+      "slot_name": "STUDIO CLEAN",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "HRM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 36,
+      "performance_name": "RF 2013-2023",
+      "slot": 1,
+      "slot_name": "BRINGING",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 36,
+      "performance_name": "RF 2013-2023",
+      "slot": 2,
+      "slot_name": "DAY IN NASH",
+      "candidate_primary": "O183",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 36,
+      "performance_name": "RF 2013-2023",
+      "slot": 3,
+      "slot_name": "PURPLE HOUSE",
+      "candidate_primary": "HRM",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 36,
+      "performance_name": "RF 2013-2023",
+      "slot": 4,
+      "slot_name": "PURE 2021",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 36,
+      "performance_name": "RF 2013-2023",
+      "slot": 5,
+      "slot_name": "MODERN LEAD",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 37,
+      "performance_name": "RF 2026",
+      "slot": 1,
+      "slot_name": "MAKE WEATHER",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 37,
+      "performance_name": "RF 2026",
+      "slot": 2,
+      "slot_name": "BLACK NIGHT",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "O183"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 37,
+      "performance_name": "RF 2026",
+      "slot": 3,
+      "slot_name": "TWO SHADES",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "HRM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 37,
+      "performance_name": "RF 2026",
+      "slot": 4,
+      "slot_name": "LIGHT FANDANGO",
+      "candidate_primary": "ODS",
+      "candidate_alternates": [
+        "HRM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 37,
+      "performance_name": "RF 2026",
+      "slot": 5,
+      "slot_name": "FANDANGO FM",
+      "candidate_primary": "O183",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 38,
+      "performance_name": "VAI GILBERT BECKER",
+      "slot": 1,
+      "slot_name": "VAI FTLOG",
+      "candidate_primary": "BE",
+      "candidate_alternates": [
+        "SLO"
+      ],
+      "favorite_source": null,
+      "curation_note": "Carvin X100B not verified in Tone Junkie catalog; BE50LX/SOLD100 are practical tonal stand-ins only.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 38,
+      "performance_name": "VAI GILBERT BECKER",
+      "slot": 2,
+      "slot_name": "VAI TENDER",
+      "candidate_primary": "BE",
+      "candidate_alternates": [
+        "SLO"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 38,
+      "performance_name": "VAI GILBERT BECKER",
+      "slot": 3,
+      "slot_name": "GILBERT GOY",
+      "candidate_primary": "LAN",
+      "candidate_alternates": [
+        "BE"
+      ],
+      "favorite_source": null,
+      "curation_note": "Laney original for Gilbert is not a Marshall; do not label Mars LJ800 as an exact source.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 38,
+      "performance_name": "VAI GILBERT BECKER",
+      "slot": 4,
+      "slot_name": "GILBERT SILENCE",
+      "candidate_primary": "LAN",
+      "candidate_alternates": [
+        "BE"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 38,
+      "performance_name": "VAI GILBERT BECKER",
+      "slot": 5,
+      "slot_name": "BECKER ALTIT",
+      "candidate_primary": "JCM",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 39,
+      "performance_name": "VAN HALEN",
+      "slot": 1,
+      "slot_name": "VH1 BROWN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 39,
+      "performance_name": "VAN HALEN",
+      "slot": 2,
+      "slot_name": "VH2 WOMEN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 39,
+      "performance_name": "VAN HALEN",
+      "slot": 3,
+      "slot_name": "VH FAIR",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JOS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 39,
+      "performance_name": "VAN HALEN",
+      "slot": 4,
+      "slot_name": "VH PANAMA",
+      "candidate_primary": "JOS",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 39,
+      "performance_name": "VAN HALEN",
+      "slot": 5,
+      "slot_name": "VH 5150 ERA",
+      "candidate_primary": "SLO",
+      "candidate_alternates": [
+        "JOS"
+      ],
+      "favorite_source": null,
+      "curation_note": "1986 album 5150 predates Peavey 5150 amplifier (1992). Keep 1986-era Marshall/Soldano-style target separate.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 40,
+      "performance_name": "TIMMONS GOVAN",
+      "slot": 1,
+      "slot_name": "ELECTRIC GYPSY",
+      "candidate_primary": "LON",
+      "candidate_alternates": [
+        "TRI"
+      ],
+      "favorite_source": null,
+      "curation_note": "Original studio Electric Gypsy used a VHT Pitbull, not the later Mesa Lone Star. Loanster models later Timmons live tonal family.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 40,
+      "performance_name": "TIMMONS GOVAN",
+      "slot": 2,
+      "slot_name": "GYPSY CLEAN",
+      "candidate_primary": "LON",
+      "candidate_alternates": [
+        "TRI"
+      ],
+      "favorite_source": null,
+      "curation_note": "Later Mesa Lone Star clean; choose low-gain Loanster capture.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 40,
+      "performance_name": "TIMMONS GOVAN",
+      "slot": 3,
+      "slot_name": "GOVAN WAVES",
+      "candidate_primary": "BE",
+      "candidate_alternates": [
+        "LON"
+      ],
+      "favorite_source": null,
+      "curation_note": "Cornford amp family is not verified in Tone Junkie pack. BE50LX is only a functional stand-in.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 40,
+      "performance_name": "TIMMONS GOVAN",
+      "slot": 4,
+      "slot_name": "GOVAN FIVES",
+      "candidate_primary": "BE",
+      "candidate_alternates": [
+        "SLO"
+      ],
+      "favorite_source": null,
+      "curation_note": "Cornford MK50 II not represented exactly by BE50LX; prioritize response and articulation.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 40,
+      "performance_name": "TIMMONS GOVAN",
+      "slot": 5,
+      "slot_name": "GOVAN ARISTOCRATS",
+      "candidate_primary": "BE",
+      "candidate_alternates": [
+        "MRK"
+      ],
+      "favorite_source": null,
+      "curation_note": "Aristocrats-era Victory/Cornford tones require audition of equivalents, not exact-brand claims.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 41,
+      "performance_name": "EAGLES",
+      "slot": 1,
+      "slot_name": "HOTEL 12STR",
+      "candidate_primary": "ACOUSTIC",
+      "candidate_alternates": [
+        "AC"
+      ],
+      "favorite_source": null,
+      "curation_note": "Hotel California intro requires acoustic 12-string. Amp alternative supports other guitar part, not acoustic authenticity.",
+      "flags": [
+        "Instrument requirement cannot be solved by profile choice."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 41,
+      "performance_name": "EAGLES",
+      "slot": 2,
+      "slot_name": "HOTEL FELDER",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "AC"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 41,
+      "performance_name": "EAGLES",
+      "slot": 3,
+      "slot_name": "HOTEL WALSH",
+      "candidate_primary": "JCM",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 41,
+      "performance_name": "EAGLES",
+      "slot": 4,
+      "slot_name": "FAST LANE",
+      "candidate_primary": "JCM",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 41,
+      "performance_name": "EAGLES",
+      "slot": 5,
+      "slot_name": "EAGLES CLEAN",
+      "candidate_primary": "AC",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 42,
+      "performance_name": "POLYPHIA",
+      "slot": 1,
+      "slot_name": "POLY GOAT",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 42,
+      "performance_name": "POLYPHIA",
+      "slot": 2,
+      "slot_name": "PLAYING GOD",
+      "candidate_primary": "ACOUSTIC",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": "Playing God uses nylon-style acoustic guitar; no electric amplifier profile produces the instrument's physical response.",
+      "flags": [
+        "Instrument requirement cannot be solved by profile choice."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 42,
+      "performance_name": "POLYPHIA",
+      "slot": 3,
+      "slot_name": "40OZ CHAMPAGNE",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "MRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 42,
+      "performance_name": "POLYPHIA",
+      "slot": 4,
+      "slot_name": "OD EGO LEAD",
+      "candidate_primary": "MRK",
+      "candidate_alternates": [
+        "BE"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 42,
+      "performance_name": "POLYPHIA",
+      "slot": 5,
+      "slot_name": "CHIMERA HEAVY",
+      "candidate_primary": "MRK",
+      "candidate_alternates": [
+        "STE"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 43,
+      "performance_name": "ERIC JOHNSON",
+      "slot": 1,
+      "slot_name": "CLIFFS STUDIO",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 43,
+      "performance_name": "ERIC JOHNSON",
+      "slot": 2,
+      "slot_name": "CLIFFS LIVE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 43,
+      "performance_name": "ERIC JOHNSON",
+      "slot": 3,
+      "slot_name": "EJ CLEAN STEREO",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 43,
+      "performance_name": "ERIC JOHNSON",
+      "slot": 4,
+      "slot_name": "EJ DIRTY RHTHM",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JCM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 43,
+      "performance_name": "ERIC JOHNSON",
+      "slot": 5,
+      "slot_name": "EJ FUZZ LEAD",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 44,
+      "performance_name": "JEFF BECK",
+      "slot": 1,
+      "slot_name": "CAUSE LOVERS",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 44,
+      "performance_name": "JEFF BECK",
+      "slot": 2,
+      "slot_name": "FREEWAY JAM",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JMP"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 44,
+      "performance_name": "JEFF BECK",
+      "slot": 3,
+      "slot_name": "LED BOOTS",
+      "candidate_primary": "JCM",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 44,
+      "performance_name": "JEFF BECK",
+      "slot": 4,
+      "slot_name": "WHERE WERE YOU",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 44,
+      "performance_name": "JEFF BECK",
+      "slot": 5,
+      "slot_name": "NADIA / LATE",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "ODS"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 45,
+      "performance_name": "YNGWIE MALMSTEEN",
+      "slot": 1,
+      "slot_name": "BLACK STAR CLEAN",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JCM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 45,
+      "performance_name": "YNGWIE MALMSTEEN",
+      "slot": 2,
+      "slot_name": "RISING FORCE",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JCM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 45,
+      "performance_name": "YNGWIE MALMSTEEN",
+      "slot": 3,
+      "slot_name": "FAR BEYOND",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JCM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 45,
+      "performance_name": "YNGWIE MALMSTEEN",
+      "slot": 4,
+      "slot_name": "TRILOGY ODYSSEY",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "JCM"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 45,
+      "performance_name": "YNGWIE MALMSTEEN",
+      "slot": 5,
+      "slot_name": "MODERN YJM",
+      "candidate_primary": "JCM",
+      "candidate_alternates": [
+        "JUB"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 46,
+      "performance_name": "FLEETWOOD RUMOURS",
+      "slot": 1,
+      "slot_name": "DREAMS CLEAN",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 46,
+      "performance_name": "FLEETWOOD RUMOURS",
+      "slot": 2,
+      "slot_name": "GO YOUR WAY",
+      "candidate_primary": "HI",
+      "candidate_alternates": [
+        "FEN"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 46,
+      "performance_name": "FLEETWOOD RUMOURS",
+      "slot": 3,
+      "slot_name": "THE CHAIN OUTRO",
+      "candidate_primary": "HI",
+      "candidate_alternates": [
+        "PLEX"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 46,
+      "performance_name": "FLEETWOOD RUMOURS",
+      "slot": 4,
+      "slot_name": "NEVER GOING",
+      "candidate_primary": "ACOUSTIC",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": "Never Going Back Again is acoustic; amp is not a substitute.",
+      "flags": [
+        "Instrument requirement cannot be solved by profile choice."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 46,
+      "performance_name": "FLEETWOOD RUMOURS",
+      "slot": 5,
+      "slot_name": "GOLD DUST",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DRV"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 47,
+      "performance_name": "METALCORE",
+      "slot": 1,
+      "slot_name": "ATR SIX",
+      "candidate_primary": "MRK",
+      "candidate_alternates": [
+        "STE"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 47,
+      "performance_name": "METALCORE",
+      "slot": 2,
+      "slot_name": "ATR LEAD",
+      "candidate_primary": "MRK",
+      "candidate_alternates": [
+        "STE"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 47,
+      "performance_name": "METALCORE",
+      "slot": 3,
+      "slot_name": "KSE DIRTY",
+      "candidate_primary": "STE",
+      "candidate_alternates": [
+        "MRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 47,
+      "performance_name": "METALCORE",
+      "slot": 4,
+      "slot_name": "KSE CLEAN",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "MRK"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 47,
+      "performance_name": "METALCORE",
+      "slot": 5,
+      "slot_name": "AILD 6505",
+      "candidate_primary": "STE",
+      "candidate_alternates": [
+        "MRK"
+      ],
+      "favorite_source": null,
+      "curation_note": "AILD historical 6505/5150-style rigs are not verified as present in catalog; source selection is a tonal approximation.",
+      "flags": [
+        "Check circuit/source-era mismatch against original capture_selector."
+      ],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 48,
+      "performance_name": "EAGLES EARLY",
+      "slot": 1,
+      "slot_name": "NIGHTS RHYTHM",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "AC"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 48,
+      "performance_name": "EAGLES EARLY",
+      "slot": 2,
+      "slot_name": "NIGHTS FELDER",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "VIB"
+      ],
+      "favorite_source": null,
+      "curation_note": "One of These Nights Felder reference: 1959 Les Paul into narrow-panel tweed Deluxe; select a restrained pushed Deluxe capture.",
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 48,
+      "performance_name": "EAGLES EARLY",
+      "slot": 3,
+      "slot_name": "NIGHTS HARMONY",
+      "candidate_primary": "DEL",
+      "candidate_alternates": [
+        "AC"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 48,
+      "performance_name": "EAGLES EARLY",
+      "slot": 4,
+      "slot_name": "WITCHY RIFF",
+      "candidate_primary": "FEN",
+      "candidate_alternates": [
+        "DEL"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    },
+    {
+      "performance_number": 48,
+      "performance_name": "EAGLES EARLY",
+      "slot": 5,
+      "slot_name": "WITCHY SOLO",
+      "candidate_primary": "PLEX",
+      "candidate_alternates": [
+        "DEL"
+      ],
+      "favorite_source": null,
+      "curation_note": null,
+      "flags": [],
+      "exact_profile_name": null,
+      "physical_pack_confirmed": false,
+      "auditioned": false
+    }
+  ],
+  "selection_protocol": {
+    "first": "Match source circuit/gain/cab to original per-Rig capture_selector; do not rank source by 2.0/Liquid label alone.",
+    "second": "Audition primary and alternate at matched output loudness, same guitar/pickup and monitoring system.",
+    "third": "Record exact imported Rig filename, cabinet, gain, provenance, and chosen effects modifications in ignored state/local_inventory.json.",
+    "fourth": "Back up Profiler and Rig Manager local library; check bank occupancy before writing any Performance.",
+    "fifth": "Save one pilot, reload and verify effects and Remote I-II-III-IIII switches; never claim completion without read-after-write."
+  }
+}
