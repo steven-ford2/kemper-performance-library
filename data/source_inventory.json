@@ -1,10 +1,11 @@
 {
-  "source_inventory_status": "purchase_confirmed__downloaded_archive_not_inspected",
+  "source_inventory_status": "purchase_confirmed__inspired_by_content_reported__archive_not_inspected",
   "verified_owned_from_user_discussion": [
     "Sinewave Continuum OD Kemper pack",
     "Tone Junkie free JM Continuum rig",
     "Kemper Remote",
-    "Tone Junkie Kemper Everything Pack (2026-11-29 confirmed fulfilled order; $0 after discount)"
+    "Tone Junkie Kemper Everything Pack (2026-11-29 confirmed fulfilled order; $0 after discount)",
+    "Tone Junkie Inspired By content reported by user in Everything Pack download (specific subcollections not yet enumerated)"
   ],
   "device_note": "MK2; prior registration indicates PowerRack MK2, but inspect actual connected unit/model before assuming head/rack/power outputs.",
   "capture_filenames": "not_known__exact_kipr_krig_names_need_local_zip_inventory",
@@ -15,9 +16,18 @@
     "owned Tone Junkie JM Continuum Rig",
     "owned Sinewave Continuum OD pack",
     "other installed profiles determined by Rig Manager inventory",
-    "Tone Junkie Kemper Everything Pack standard amp packs (contents not inspected)"
+    "Tone Junkie Kemper Everything Pack standard amp packs (contents not inspected)",
+    "Tone Junkie Inspired By artist Performances (user says these came with Everything Pack; exact folders not yet inventoried)"
   ],
   "prohibited": "Do not ship, redistribute, or commit commercial/profile files or exported settings copied from paid packs unless explicitly licensed.",
   "current_source_selection_overlay": "data/tone_junkie_2026_source_candidates.json",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30",
+  "inspired_by_bundle_status": "included_according_to_user__specific_packs_not_individually_verified",
+  "inspired_by_catalog_candidates": [
+    "Inspired by JM (Kemper)",
+    "INSPIRED BY JH (Kemper)",
+    "Inspired by Eddie (Kemper)",
+    "Inspired by Slash (Kemper)",
+    "Inspired by THE 80s (Kemper)"
+  ]
 }
