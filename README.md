@@ -2,11 +2,13 @@
 
 A structured, **non-destructive** blueprint for programming Kemper Profiler MK2 + Kemper Remote in Rig Manager. Consolidated from artist-specific discussions into one collision-free candidate map suitable for Codex and computer control.
 
-**Status as of 2026-11-29: proposed, not installed, purchased Tone Junkie Everything Pack confirmed, exact downloaded rigs not inventoried, audio not calibrated.** The instructions here are designs for Codex and Rig Manager, not actual programmed device settings.
+**Status as of 2026-11-30: proposed, not installed, purchased Tone Junkie Everything Pack confirmed (including Inspired By content per user), exact downloaded rigs not inventoried, audio not calibrated.** The instructions here are designs for Codex and Rig Manager, not actual programmed device settings.
 
 ## Tone Junkie Everything Pack — Nov 29, 2026 update
 
-The user acquired the **Tone Junkie Kemper Everything Pack for $0** and also owns the separately purchased **Sinewave Continuum OD**. The original 48 proposed Performances and their effects/Remote assignments are preserved. The new [240-slot Tone Junkie/Sinewave candidate source map](data/tone_junkie_2026_source_candidates.json) and [audition/build guide](docs/tone-junkie-2026-performance-plan.md) show primary/alternate amp packs by slot (including *Journeyman* SOLD 100 and Timmons Loanster/Trident). **This update does not assert specific commercial Rig filenames, physical imported profiles, or programmed hardware.** All bank assignments remain conditional on actual device occupancy.
+The user acquired the **Tone Junkie Kemper Everything Pack for $0**, reports the download also contained **Inspired By artist collections despite the public storefront's general exclusion language**, and also owns the separately purchased **Sinewave Continuum OD**. The original 48 proposed Performances and their effects/Remote assignments are preserved. The new [240-slot Tone Junkie/Sinewave candidate source map](data/tone_junkie_2026_source_candidates.json) and [audition/build guide](docs/tone-junkie-2026-performance-plan.md) show primary/alternate amp packs by slot (including *Journeyman* SOLD 100 and Timmons Loanster/Trident). **This update does not assert specific commercial Rig filenames, physical imported profiles, or programmed hardware.** All bank assignments remain conditional on actual device occupancy.
+
+**November 30 source update:** the candidate map now includes audition pointers to vendor-built *Inspired by JM, JH, Eddie, Slash* and *the 80s* Performances wherever relevant. Confirm the actual folder names before treating each individual collection as owned. See the [updated build guide](docs/tone-junkie-2026-performance-plan.md#november-30-update--inspired-by-packs-were-included-in-the-received-download). Existing original banks and Favorites ordering remain unchanged.
 
 ## Included
 
