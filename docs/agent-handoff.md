@@ -9,3 +9,7 @@ Favorites must occupy proposed banks **01–05**, not the last positions. Source
 ## Purchased profile library update (2026-11-29)
 
 User owns the Tone Junkie Kemper Everything Pack, confirmed fulfilled order at $0; separately owns Sinewave Continuum OD. **Before GUI work**, read `docs/tone-junkie-2026-performance-plan.md` and `data/tone_junkie_2026_source_candidates.json`, inventory the user's actual downloaded ZIP and Rig Manager imported filenames, and reconcile 240 amp-pack candidates to specific rigs/cabs. Preserve the original source artist specs/effects and numerically first Favorites 01–05. Test a pilot with approved backups and bank occupancy check; do not claim that GitHub documentation changes installed these performances.
+
+## Inspired By content included in actual Everything Pack download (2026-11-30 user report)
+
+Despite the general storefront exclusions, the user says the purchased download also contains Inspired By packs. Treat user possession as stronger evidence for this order than generic catalog terms, but verify the **specific** available collections from local folders. Review `inspired_by_catalog` and each `slots[].inspired_by_performance_audition_candidates` in `data/tone_junkie_2026_source_candidates.json`. Prioritize factory-built Inspired By JM, JH and Eddie for A/B auditions; **do not assume** all five published collections or individual Performance filenames are actually present until inspected. Preserve all original banks, Favorites, effect settings and commercial content without destructive overwrite.
