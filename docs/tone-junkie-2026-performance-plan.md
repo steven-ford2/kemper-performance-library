@@ -1,8 +1,26 @@
-# Tone Junkie Everything Pack — revised source plan (2026-11-29)
+# Tone Junkie Everything Pack — revised source plan (updated 2026-11-30)
 
 **Status: candidate selection only. No downloaded profile archive, imported Rig, connected Kemper, source filename, hardware bank occupancy, or audio level was inspected or altered.** User purchase confirmed as fulfilled at **$0** on Nov 29, 2026. This document changes *proposed source selection*, not the established 48 Performance specs.
 
 Machine-readable **240-slot companion**: [data/tone_junkie_2026_source_candidates.json](../data/tone_junkie_2026_source_candidates.json). Existing `specs/*.json`, `data/performance_registry.json`, and the first-numeric-Favorites order stay authoritative. This layer does not replace source Rig names with guessed filenames.
+
+## November 30 update — Inspired By packs were included in the received download
+
+**User confirmation overrides the generic storefront exclusion for this specific order:** the user reports that their $0 fulfilled Everything Pack download *also came with Inspired By collections*. Do not silently exclude them in source selection. **We still have not inspected the actual download**, so exact bundle names, individual packs present, source Rig filenames, and stored Performances remain to be verified from the user's archive.
+
+The published Kemper Inspired By catalog lists the following *candidate* factory-built collections. If all five are present, the vendor lists **49 full Performances** in total; that is not evidence that all 49 were in this particular download.
+
+| Collection | Vendor-listed Performances | Where to compare in this project |
+|---|---:|---|
+| [Inspired by JM](https://tonejunkiestore.com/inspiredby/p/inspired-by-jm-kemper) | 10 | Mayer banks 06–12 and Favorites 01; especially Trust Myself, Gravity, Slow Dancing, Crossroads and I Guess I Just Feel Like |
+| [Inspired by JH](https://tonejunkiestore.com/inspiredby/p/inspired-by-jh-kemper) | 11 | Hendrix banks 13–17 and Favorites 02; test vendor JTM45/100/Bassman captures against Purple Plexi 2.0 and JMP |
+| [Inspired by Eddie](https://tonejunkiestore.com/inspiredby/p/inspired-by-eddie-kemper) | 8 | Van Halen bank 39 and Favorites 04; compare vendor Super Lead/SLO rigs with earlier proposed Plexi/JOSE rigs |
+| [Inspired by Slash](https://tonejunkiestore.com/inspiredby/p/inspired-by-slash-kemper) | 7 | Optional audition for Marshall SuperLead/Jubilee amp character (e.g., Clapton Marshall bank 27); not historically a Clapton capture |
+| [Inspired by THE 80s](https://tonejunkiestore.com/inspiredby/p/inspired-by-the-80s-kemper) | 13 | Optional rack-effects/stereo-reference material for 80s-inspired sounds; not an exact *Journeyman* or *Sob Rock* preset |
+
+**Changed method:** import the existing commercial artist Performances to a separate Rig Manager local folder. Listen to each already-configured artist Rig, inspect its amp/cab, gain, effects, expression and Remote assignments, then *copy selected Rigs into the planned five-slot original banks* rather than overwriting user work or assuming the vendor's bank layout is ideal. A vendor factory Performance may already be an excellent starting point; do not rebuild its effects spec without A/B comparison.
+
+**Priority 1:** JM Inspired By vs owned Sinewave Continuum for Mayer songs. **Priority 2:** JH Inspired By vs Purple Plexi 2.0 for Hendrix. **Priority 3:** Eddie Inspired By vs Plexi/JOSE for Van Halen. Clapton *Journeyman* stays centered on the separate SOLD 100 amp pack, because no dedicated Inspired By Clapton collection appears on the current catalog.
 
 ## What to audition first
 
@@ -71,4 +89,4 @@ For 38 Vai: try BE50LX then SOLD 100; Gilbert: Mars LJ 800 then BE50LX, checking
 
 ## Source and inclusion uncertainty
 
-Tone Junkie's official [Kemper catalog](https://tonejunkiestore.com/profile-packs) lists the candidate packs. The [Everything Pack terms](https://tonejunkiestore.com/profile-packs/p/everything-pack) say standard amp packs are included, but artist, official-brand and Inspired By packs are excluded, and future packs are not a subscription. **The purchased download was not provided for file inventory, so pack membership and exact capture filenames cannot yet be asserted individually for this order.** Sinewave Continuum OD was purchased separately. No additional purchases are required for this trial plan.
+Tone Junkie's official [Kemper catalog](https://tonejunkiestore.com/profile-packs) lists the candidate packs. The [Everything Pack terms](https://tonejunkiestore.com/profile-packs/p/everything-pack) publicly say Inspired By packs are excluded and future releases are not a subscription. **However, the user reports their specific November 29 fulfilled download contained Inspired By content.** Treat that as positive user evidence of extra entitlement, while validating the actual included pack folders and exact Rig/Performance filenames locally; vendor bundle policy alone cannot establish this order's contents. Sinewave Continuum OD was purchased separately. No additional purchases are required for this trial plan.
